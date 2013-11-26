@@ -2,5 +2,5 @@ Compare and hear the difference between two different audio APIs and sample rate
 
 The source code (as well as application binary) for this project can be downloaded from the list of featured downloads or from the Source section.
 
-![Main page](https://github.com/nokia-developer/audio-recorder/raw/master/doc/audio_recorder_main_page.png)&nbsp;
-![Audio files page](https://github.com/nokia-developer/audio-recorder/raw/master/doc/audio_recorder_files_page.png)
+![Main page](https://github.com/nokia-developer/audio-recorder/raw/master/doc/audio_recorder_main_page_small.png)&nbsp;
+![Audio files page](https://github.com/nokia-developer/audio-recorder/raw/master/doc/audio_recorder_files_page_small.png)
